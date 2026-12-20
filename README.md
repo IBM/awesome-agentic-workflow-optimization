@@ -63,6 +63,7 @@ The list is organized by **when workflow structure is determined**: static optim
 | --- | --- | --- |
 | MermaidFlow: Redefining Agentic Workflow Generation via Safety-Constrained Evolutionary Programming | 2025 | [Link](https://arxiv.org/abs/2505.22967) |
 | VFlow: Discovering Optimal Agentic Workflows for Verilog Generation | 2026 | [Link](https://arxiv.org/abs/2504.03723) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ## Dynamic Optimization and Runtime Adaptation
 
